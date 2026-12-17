@@ -4,7 +4,6 @@ AI-powered website generator that creates professional, responsive websites in u
 
 ![Next.js](https://img.shields.io/badge/Next.js-14-black) ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Neon-4169E1) ![Railway](https://img.shields.io/badge/Deploy-Railway-0B0D0E)
 
-🔗 **Live Demo:** [sedinside.no](https://sedinside.no)
 
 ## Overview
 
